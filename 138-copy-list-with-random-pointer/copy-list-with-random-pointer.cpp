@@ -16,14 +16,6 @@ public:
 
 class Solution {
 public:
-    void print(Node* head){
-        Node* curr = head;
-        while(curr){
-            cout<<curr->val<<" ";
-            curr = curr->next;
-        }
-        cout<<endl;
-    }
 
     Node* copyRandomList(Node* head) {
         if(!head) return NULL;
@@ -36,7 +28,6 @@ public:
             curr->next = clone;
             curr = curr->next->next;
         }
-        // print(head);
 
         curr = head;
         while(curr && curr->next){
