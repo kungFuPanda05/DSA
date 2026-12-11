@@ -20,10 +20,7 @@ public:
         stack <char> st;
         for(auto val: s){
             if(!st.empty() && end(val) && f(st.top())==val) st.pop();
-            else {
-                if(end(val)) return false;
-                else st.push(val);
-            }
+            else st.push(val);
         }
         return st.empty();
     }
